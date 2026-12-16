@@ -13,6 +13,7 @@
 - https://pushshift.io/ - Pushshift API used for Reddit data collection
 - https://api.pushshift.io/reddit/search/ - Pushshift Reddit search endpoint used by query construction
 - https://files.pushshift.io/reddit/ - downloadable Pushshift Reddit data archives referenced by the file-ingestion workflow
+- https://oauth.reddit.com/ - Reddit OAuth API base used by the subreddit refresh helper
 - https://www.reddit.com/dev/api/ - Reddit OAuth and API reference for subreddit refresh helpers
 
 ## Documentation and Specifications
