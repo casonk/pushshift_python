@@ -4,6 +4,9 @@ All notable changes to `pushshift_python` are documented here.
 
 ## Unreleased
 
+### Changed
+- CI: jobs are skipped when a change cannot affect them (rules in `ci.yml`).
+
 ## 0.1.1 - 2026-10-18
 
 - Replaced the development extra's Git URL with published `dyno-lab` so PyPI
